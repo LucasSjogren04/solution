@@ -1,0 +1,94 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 24px;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    background: #f1f5f9;
+}
+
+.garage-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 18px;
+    background: #0f172a;
+    border-radius: 12px;
+}
+
+h1 {
+    margin: 0 0 16px;
+    text-align: center;
+    font-size: 1.25rem;
+    color: #a855f7;
+}
+
+.grid-garage {
+    display: grid;
+    grid-template-columns: 1fr 1.6fr 1fr;
+    grid-template-rows: repeat(3, 70px);
+    gap: 10px;
+    padding: 12px;
+    background: #1e293b;
+    border: 2px solid #475569;
+    border-radius: 10px;
+}
+
+.roadway {
+    grid-column: 2;
+    grid-row: 1 / 4;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #0f172a;
+    border-left: 4px dashed #e2e8f0;
+    border-right: 4px dashed #e2e8f0;
+    color: #cbd5e1;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+.parking-spot {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #334155;
+    border: 2px solid #94a3b8;
+    border-radius: 8px;
+    font-size: 2rem;
+}
+
+/* Vänster kolumn */
+.spot-1 {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.spot-3 {
+    grid-column: 1;
+    grid-row: 2;
+}
+
+.spot-4 {
+    grid-column: 1;
+    grid-row: 3;
+}
+
+/* Höger kolumn */
+.spot-2 {
+    grid-column: 3;
+    grid-row: 1;
+}
+
+.vip-limo {
+    grid-column: 3;
+    grid-row: 2 / span 2;
+
+    background: #3b0764;
+    border-color: #a855f7;
+}
